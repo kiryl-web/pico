@@ -1,5 +1,3 @@
-from time import sleep
-
 from machine import Pin, PWM, I2C
 import time
 from lcd_1in14 import LCD_1inch14
