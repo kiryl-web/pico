@@ -1,0 +1,25 @@
+
+#Aus https://docs.sunfounder.com/projects/umsk/de/latest/04_pi_pico/pico_lesson05_mpu6050.html
+
+imu.py ist vorgegebenn und Notwendig für Sensor
+vector3d.py ist vorgegebenn und Notwendig für Sensor
+example_sensor.py ist ebenfalls vorgegeben und damit kann man Testen, ob alles stimmt
+
+#Aus https://files.waveshare.com/upload/5/5a/Pico_code.7z
+lcd_1in14.py
+
+
+Pin 14 → LCD SCK
+Pin 15 → LCD MOSI
+Pin 13 → LCD CS
+Pin 12 → LCD DC
+Pin 16 → LCD RST
+Pin 17 → LCD BL
+
+Pin 20 → KEY0
+Pin 22 → KEY1
+
+Pin 26 → MPU SDA
+Pin 27 → MPU SCL
+Pin 36 → MPU VCC
+Pin 23 → MPU GND
