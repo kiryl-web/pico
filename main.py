@@ -20,11 +20,18 @@ allButton = Pin(17, Pin.IN, Pin.PULL_UP)
 
 show_accel = True
 
+current_toggle = toggleButton.value()
+last_toggle = 1
+
 while True:
 
-    if toggleButton.value == 0: # show_accel = (toggleButton.value() == 0) would only display while pressed
+
+    current_toggle = toggleButton.value()
+    if last_toggle == 1 and current_toggle == 0:
         show_accel = not show_accel
-        time.sleep(1)
+
+    last_toggle = current_toggle
+
 
     show_all = (allButton.value() == 0)
 
@@ -48,4 +55,5 @@ while True:
 
     lcd.show()
     time.sleep(0.1)
+
 
